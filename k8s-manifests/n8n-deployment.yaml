@@ -1,0 +1,3 @@
+# n8n Deployment
+# TODO: Deployment for n8n official image
+# TODO: PersistentVolumeClaim to save workflows

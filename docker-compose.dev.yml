@@ -1,0 +1,3 @@
+# Docker Compose for Local Development
+# TODO: Define services for Agent, Redis, and MCP servers (mocking K8s)
+# TODO: Useful for testing logic before deploying to Minikube

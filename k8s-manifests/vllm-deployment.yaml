@@ -1,0 +1,3 @@
+# vLLM Deployment (The Semantic Compressor)
+# TODO: Deployment using 'vllm/vllm-openai' image
+# TODO: Service definition (ClusterIP) on port 8000
